@@ -39,13 +39,15 @@ The project helps manage books, issue books, return books, and perform basic lib
 
 ## 💻 How to Run
 
-Compile the program:
+### 1️⃣ Compile the program
+
+### 2️⃣ Run the program
 
 ---
 
 ## 💰 Fine Calculation Logic
-- Allowed Days: 7  
-- Fine per day: ₹10  
+- Allowed Days = 7  
+- Fine Per Day = ₹10  
 
 Fine = Extra Days × 10
 
