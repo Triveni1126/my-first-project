@@ -3,7 +3,7 @@
 ## 👩‍💻 About Project
 This is a **Console Based Library Management System** developed using Java.
 
-The project helps manage books, issue books, return books, and calculate basic library operations.
+The project helps manage books, issue books, return books, and perform basic library operations.
 
 ---
 
@@ -15,6 +15,8 @@ The project helps manage books, issue books, return books, and calculate basic l
 ✅ Issue & Return Books  
 ✅ File Storage Support  
 ✅ Sorting Books  
+✅ Student Tracking  
+✅ Fine Calculation  
 
 ---
 
@@ -24,13 +26,17 @@ The project helps manage books, issue books, return books, and calculate basic l
 - File Handling
 - ArrayList
 - Scanner Input
+- LocalDate API
 
 ---
 
 ## 📂 Project Structure
 - Main.java → Main application logic  
+- books.txt → Data storage file  
 - README.md → Project documentation  
 
 ---
 
 ## 💻 How to Run
+
+Compile the program:
